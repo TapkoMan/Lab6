@@ -1,0 +1,3 @@
+C:\Users\ADMIN\Desktop\Massive-for-sasha-main\Massive\x64\Debug\Massive.vcxproj.AssemblyReference.cache
+C:\Users\ADMIN\Desktop\Massive-for-sasha-main\Massive\x64\Debug\Massive.MyForm.resources
+C:\Users\ADMIN\Desktop\Massive-for-sasha-main\Massive\x64\Debug\Massive.vcxproj.GenerateResource.cache
